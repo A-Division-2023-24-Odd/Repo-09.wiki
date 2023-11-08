@@ -12,3 +12,6 @@
 
 #### FINAL CIRCUIT 
 ![Screenshot 2023-11-08 211341](https://github.com/A-Division-2023-24-Odd/Repo-09/assets/145955874/cbc22328-9604-4291-910c-3298951728be)
+
+
+# FLOW CHART 
