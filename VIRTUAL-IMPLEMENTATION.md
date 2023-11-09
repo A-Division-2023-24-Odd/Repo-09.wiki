@@ -15,6 +15,9 @@
 
 ## SUB SYSTEM 2 ( MOVEMENT UNIT )
 ### PARTS 
+#### ARDUINO WITH DC MOTOR
+<img width="272" alt="Screenshot 2023-11-09 142000" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/46ac9343-1b19-4f3c-8c7e-3ce7cd788905">
+
 
 
 
