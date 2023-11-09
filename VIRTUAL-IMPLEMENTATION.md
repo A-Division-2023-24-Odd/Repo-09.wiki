@@ -31,6 +31,7 @@
 ### PARTS
  
 #### ARDUINO LASER 
+<img width="410" alt="Screenshot 2023-11-09 151109" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/8dedf73c-0913-46a9-8d88-e491d9e0d7e8">
 
 
 #### ARDUINO WITH STDP SLIDE SWITCH AND LED
