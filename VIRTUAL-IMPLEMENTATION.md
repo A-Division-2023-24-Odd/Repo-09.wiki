@@ -41,7 +41,8 @@
 <img width="433" alt="Screenshot 2023-11-09 150815" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/0bb1dac9-8d96-43f9-aabd-6527b262b927">
 
 #### FINAL CIRCUIT 
-<img width="166" alt="Screenshot 2023-11-09 151335" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/2454408e-8bba-4fbd-b1fc-8767b9e90862">
+<img width="407" alt="Screenshot 2023-11-09 153259" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/5702b00e-365c-4275-aad7-de64cc01d9ba">
+
 
 
 
