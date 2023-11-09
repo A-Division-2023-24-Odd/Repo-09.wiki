@@ -37,5 +37,10 @@
 #### ARDUINO WITH STDP SLIDE SWITCH AND LED
 <img width="433" alt="Screenshot 2023-11-09 150815" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/0bb1dac9-8d96-43f9-aabd-6527b262b927">
 
+#### FINAL CIRCUIT 
+<img width="369" alt="Screenshot 2023-11-09 151346" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/bf7e7c88-9cb3-46db-b63e-63a409393926">
+
+
+
 
 
