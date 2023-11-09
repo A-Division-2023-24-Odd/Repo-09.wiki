@@ -24,8 +24,9 @@
 
 
 #### FINAL CIRCUIT
+<img width="346" alt="Screenshot 2023-11-09 152242" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/9ce97a11-029c-4bf9-981f-618384860982">
 
-<img width="320" alt="Screenshot 2023-11-09 144044" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/4907dd1e-c1df-42a4-9c50-1372b5362a2f">
+
 
 
 ## SUB SYSTEM 3 ( INDICATION UNIT )
