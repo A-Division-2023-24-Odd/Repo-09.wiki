@@ -1,5 +1,5 @@
 # CIRCUIT DESIGN 
-## SUB SYSTEM 1
+## SUB SYSTEM 1( ARCHERY UNIT )
 ### PARTS 
 #### ARDUINO WITH DC MOTOR
 ![Screenshot 2023-11-08 203259](https://github.com/A-Division-2023-24-Odd/Repo-09/assets/145955874/fb728af5-f0de-407d-97e0-e6bb0179d9a2)
@@ -13,5 +13,8 @@
 #### FINAL CIRCUIT 
 ![Screenshot 2023-11-08 211341](https://github.com/A-Division-2023-24-Odd/Repo-09/assets/145955874/cbc22328-9604-4291-910c-3298951728be)
 
+## SUB SYSTEM 2 ( MOVEMENT UNIT )
 
-# FLOW CHART 
+
+
+## SUB SYSTEM 3 ( INDICATION UNIT )
