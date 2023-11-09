@@ -27,6 +27,12 @@
 
 
 ## SUB SYSTEM 3 ( INDICATION UNIT )
+
 ### PARTS
  
 #### ARDUINO LASER 
+<img width="184" alt="Screenshot 2023-11-09 145151" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/8afedbaf-5325-46f9-8d89-59a9a6090e9c">
+<img width="454" alt="Screenshot 2023-11-09 150010" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/a2652444-5f9a-47ef-b1c3-89242326a89c">
+
+#### ARDUINO WITH STDP SLIDE SWITCH AND LED
+
