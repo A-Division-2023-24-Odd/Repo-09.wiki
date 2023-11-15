@@ -43,6 +43,8 @@
 #### FINAL CIRCUIT 
 <img width="407" alt="Screenshot 2023-11-09 153259" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/5702b00e-365c-4275-aad7-de64cc01d9ba">
 
+## Final Circuit
+<img width="443" alt="Screenshot 2023-11-15 124201" src="https://github.com/A-Division-2023-24-Odd/Repo-09/assets/147484340/10f424b5-fc27-4121-8ecd-c13eb059fb08">
 
 
 
