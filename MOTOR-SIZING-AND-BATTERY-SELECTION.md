@@ -5,6 +5,7 @@ Force = Mass * Acceleration due to gravity Force= 1.53 * 9.8 Force = 15.026 kg-c
 Torque = Force * Radius of rotating part Torque = 15.026 * 0.15 Torque = 2.2539 kg-cm
 
 Factor of safety = 1.5 Net Torque = 2.2539 * 1.5 Net Torque =  3.38085 kg-cm
+
 HENCE WE NEED TO USE 4.8 KG-CM NEMA 17 STEPPER MOTOR 
 ## DC MOTOR 
 AS WE ARE USING RACK AND PINION MECHANISM
